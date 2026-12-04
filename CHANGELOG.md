@@ -1,3 +1,9 @@
+## [1.0.2] - 2026-12-03
+
+### Agregado
+-Informe APA V7
+-Captura matriz_ejecucion
+
 ## [1.0.1] - 2026-12-03
 
 ### Agregado
